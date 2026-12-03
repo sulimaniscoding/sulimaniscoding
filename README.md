@@ -6,13 +6,14 @@ AI undergraduate at Umm Al-Qura University, focused on applied machine learning 
 
 ## Selected project · Campus traffic forecasting
 
-Can class schedules help predict when queues will build at campus gates? I built a research prototype that turns synthetic timetables into vehicle demand in SUMO and forecasts stopped vehicles at each gate 15 minutes ahead.
+Our team built a research prototype that forecasts queues at UQU campus gates 15 minutes ahead.
 
-- Compared Random Forest and XGBoost against a persistence baseline. On the test split, the baseline had the lowest MAE; Random Forest had the lowest RMSE.
-- Tested fixed, reactive, and forecast-based gate routing under normal, peak, and incident conditions.
+**My contribution:** I developed the SUMO traffic simulation, using synthetic class schedules to model vehicle demand and test gate-routing scenarios.
+
+**Teammate contribution:** [Amr Alzahrani](https://github.com/amrinthehouse) focused on the machine-learning experiments for short-term queue forecasting.
 
 **Stack:** Python · SUMO · scikit-learn · XGBoost
 
-The results are from simulation, not field measurements or a live deployment.
+In simulation, the persistence baseline had the lowest test MAE, while Random Forest had the lowest test RMSE. These are not field measurements.
 
 [View the public project repository and simulation results](https://github.com/sulimaniscoding/UQU-Traffic)
